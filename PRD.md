@@ -146,11 +146,12 @@ Measured from the app's own local data. Evaluate at **2 weeks** (leading) and **
 
 | # | Question | Owner | Blocking? |
 | --- | --- | --- | --- |
-| 1 | What are Up's rate limits in practice for a full-history sync? (Not documented as fixed numbers; read the rate-limit response headers during the first sync.) | Engineering (spike, Milestone 1) | Blocks P0-2's backoff design |
+| 1 | ~~What are Up's rate limits in practice for a full-history sync?~~ **Answered 29 Nov 2026:** about 1,000 requests per window; a multi-year full history takes only tens of requests (about half a minute). Not a constraint. | Engineering (spike, Milestone 1) | Closed |
 | 2 | Are Up's categories detailed enough, or do we need custom categories on top (e.g. splitting "Groceries" from "Convenience")? | Arjun, after 2 weeks of use | Non-blocking |
 | 3 | Should salary day, not calendar month, define "this month"? (Pay cycles make month-to-date misleading.) | Arjun | Non-blocking (calendar month first) |
 | 4 | Should the local database be encrypted at rest, or is FileVault on the Mac enough? | Engineering / Arjun | Non-blocking |
 | 5 | Are 2Up (joint) accounts in scope, and how should shared spending count? | Arjun | Non-blocking (excluded until answered) |
+| 6 | How should payments to people ("Pay Anyone", Osko payments out) and ATM cash withdrawals count? Up leaves them uncategorised. **Default chosen 29 Nov 2026:** counted as spending in their own categories (Payments to people, Cash, Other transfers out). | Arjun | Non-blocking (rules can change in Milestone 4) |
 
 ## Timeline Considerations
 

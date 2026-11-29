@@ -9,10 +9,17 @@ See [PRD.md](PRD.md) for the full plan.
 
 ## Status
 
-Planning. Nothing to run yet; Milestone 1 (connect and sync) is next.
+Milestone 1 (connect and sync) is built: it syncs your full Up history into a local database and lists your latest transactions. Spending breakdowns and budgets come next.
 
-## Setup (once Milestone 1 lands)
+## Setup
+
+Needs Node 20+.
 
 1. Get a personal access token: in the Up app, or at <https://api.up.com.au>.
-2. Copy `.env.example` to `.env` and paste the token after `UP_API_TOKEN=`.
-3. `.env` is git-ignored. Never commit it, and never paste the token anywhere else.
+2. Copy `.env.example` to `.env` and paste the token after `UP_API_TOKEN=`. `.env` is git-ignored: never commit it.
+3. `npm install`
+4. `npm run build && npm start`, then open <http://127.0.0.1:4321>. The first sync pulls your full history (about half a minute).
+
+Other commands: `npm run dev` (development server), `npm run sync` (sync from the terminal), `npm test`.
+
+Your data lives in `data/money.db` on your machine only (git-ignored).
